@@ -1,4 +1,4 @@
-# Hi, I'm Sarist Pandey 👋  
+# Hi, I'm Sarist Pandey 👋 
 **Security Researcher | Red Teamer | VAPT & Ethical Hacker | Programmer**
 
 I'm a security researcher and red teamer focused on web & network penetration testing, API security, and offensive tooling. I enjoy solving HackTheBox labs and building reproducible, practical exploits and assessments.
